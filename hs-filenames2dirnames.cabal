@@ -1,0 +1,21 @@
+cabal-version:      3.14
+
+name:               hs-filenames2dirnames
+version:            0.1.0.0
+license:            Apache-2.0
+license-file:       LICENSE
+author:             yanagitani
+maintainer:         takanori.yanagitani@gmail.com
+category:           Text
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+common warnings
+    ghc-options: -Wall
+
+executable hs-filenames2dirnames
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.17.2.1, filepath
+    hs-source-dirs:   app
+    default-language: GHC2021
